@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Generated outputs
+outputs/*
+!outputs/.gitkeep
+
+# Local backup
+backup_original/
+
+# Logs and system files
+*.log
+.DS_Store
